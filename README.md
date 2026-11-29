@@ -4,8 +4,11 @@ My name is Daniel, a junior Computer Science student at UIC. I am passionate abo
 - Interests: Software engineering, cloud engineering
 - Technical skills: Python, C++, JavaScript, SQL
 
-  PROJECTS:
+Some projects I've worked on:
   
+L'oreal Skincare Chatbot: Full-stack app that lets users browse real beauty product data and generate personalized skincare and beauty routines. 
+
+
 
 <!--
 **devtom9/devtom9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
