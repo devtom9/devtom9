@@ -10,6 +10,10 @@ Some projects I've worked on:
 
 [Charity: water game](https://github.com/devtom9/06-charitywater-game): An interactive game where players collect falling water droplets before they hit the ground, designed to promote awareness of clean water access through engaging gameplay.
 
+[Personal Portfolio Website](https://github.com/devtom9/personal-portfolio): A personal portfolio website showcasing my software engineering projects, technical skills, professional experience, and educational background.
+
+Personal Finance App (In Progress): A full-stack personal finance application built with React, Node.js, Express, and PostgreSQL that allows users to manage financial accounts, track income and expenses, and categorize transactions.
+
 
 
 <!--
