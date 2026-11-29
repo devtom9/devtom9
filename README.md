@@ -6,7 +6,7 @@ My name is Daniel, a junior Computer Science student at UIC. I am passionate abo
 
 Some projects I've worked on:
   
-L'oreal Skincare Chatbot: Full-stack app that lets users browse real beauty product data and generate personalized skincare and beauty routines. 
+[L'oreal Skincare Chatbot](https://github.com/devtom9/09-prj-loreal-routine-builder): Full-stack app that lets users browse real beauty product data and generate personalized skincare and beauty routines. 
 
 
 
