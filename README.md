@@ -8,6 +8,8 @@ Some projects I've worked on:
   
 [L'oreal Skincare Chatbot](https://github.com/devtom9/09-prj-loreal-routine-builder): Full-stack app that lets users browse real beauty product data and generate personalized skincare and beauty routines. 
 
+[Charity: water game](https://github.com/devtom9/06-charitywater-game): An interactive game where players collect falling water droplets before they hit the ground, designed to promote awareness of clean water access through engaging gameplay.
+
 
 
 <!--
